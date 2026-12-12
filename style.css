@@ -4,6 +4,9 @@ a{color:var(--orange)}.wrap{max-width:920px;margin:auto;padding:0 20px}
 header{border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;flex-wrap:wrap;gap:8px}
 .logo{font-weight:800;letter-spacing:.04em;color:var(--ivory);text-decoration:none;font-size:20px}.logo span{color:var(--orange)}
 nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:14px}nav a:hover{color:var(--ivory)}
+.fine{font-size:12px;color:var(--muted);margin:8px 0 0}.fine a{color:var(--muted)}
+.signup{background:#1a0f06;border:1px solid #ff7a1a;border-radius:12px;padding:20px;margin-top:40px}.signup h2{margin-top:0}
+.signup .row{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:13px;color:#cfc8bb}.signup .row input{width:auto;margin-top:3px}
 .disc{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:18px 0}
 h1{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:18px 0 12px}h1 em{font-style:normal;color:var(--orange)}
 h2{font-size:22px;margin:40px 0 12px}.lead{font-size:18px;color:#d9d3c7}
