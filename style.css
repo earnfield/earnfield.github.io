@@ -17,7 +17,7 @@ a.card{text-decoration:none;color:var(--ivory);display:block}a.card:hover{border
 .btn{display:inline-block;background:var(--orange);color:#0b0b0b;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--ivory);border:1px solid #444}
 .video{aspect-ratio:16/9;background:#141414;border:1px dashed #3a3a3a;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--muted);text-align:center;padding:20px;margin:18px 0}
-ul{padding-left:20px}li{margin:6px 0}
+ul{padding-left:20px}li{margin:6px 0}ul.checks{list-style:none;padding-left:0}ul.checks li:before{content:'✓ ';color:#ff7a1a;font-weight:800}
 label{display:block;margin:12px 0 4px;font-size:14px;color:#d9d3c7}
 input,select{width:100%;padding:12px;border-radius:8px;border:1px solid #333;background:#0f0f0f;color:var(--ivory);font-size:16px}
 output{font-size:26px;color:var(--orange);font-weight:700}small{color:var(--muted)}
